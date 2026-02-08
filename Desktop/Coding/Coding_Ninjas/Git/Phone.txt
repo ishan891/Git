@@ -1,4 +1,5 @@
 Phone
 
 touchscreen
-Scratchless-gorilla glass
+Scratchless
+gorilla glass
